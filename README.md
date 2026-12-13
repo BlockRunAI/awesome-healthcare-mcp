@@ -60,6 +60,7 @@ A curated list of MCP (Model Context Protocol) servers for healthcare, medical, 
 |------|-------------|---------|-------|
 | [Apple Health MCP Server](https://github.com/the-momentum/apple-health-mcp-server) | Apple Health data analytics | Free | ![GitHub stars](https://img.shields.io/github/stars/the-momentum/apple-health-mcp-server?style=flat) |
 | [Marrow Health MCP](https://github.com/MarrowHealth/marrow-mcp) | Self-hosted mirror of your Apple Health data | Free (self-hosted) | ![GitHub stars](https://img.shields.io/github/stars/MarrowHealth/marrow-mcp?style=flat) |
+| [Vaultbeat Apple Health MCP](https://github.com/Fino-wind/vaultbeat-apple-health) | End-to-end encrypted Apple Health MCP server with automatic background sync, local decryption, and bidirectional logging | Freemium (MIT MCP) | ![GitHub stars](https://img.shields.io/github/stars/Fino-wind/vaultbeat-apple-health?style=flat) |
 
 ---
 
