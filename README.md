@@ -52,6 +52,7 @@ A curated list of MCP (Model Context Protocol) servers for healthcare, medical, 
 | [Health Record MCP](https://github.com/jmandel/health-record-mcp) | EHR clinical data via MCP | Free | ![GitHub stars](https://img.shields.io/github/stars/jmandel/health-record-mcp?style=flat) |
 | [Eka MCP](https://github.com/eka-care/eka_mcp_server) | Indian healthcare: 500K+ drugs, 180+ protocols | Free | ![GitHub stars](https://img.shields.io/github/stars/eka-care/eka_mcp_server?style=flat) |
 
+| [OpiCalc MCP](https://github.com/jjingofarouk/opicalc-mcp) | Clinical references and calculators via [OpiCalc API](https://www.opicalc.com/developers/docs) | Requires API key | ![GitHub stars](https://img.shields.io/github/stars/jjingofarouk/opicalc-mcp?style=flat) |
 ---
 
 ## Wearables & Devices
