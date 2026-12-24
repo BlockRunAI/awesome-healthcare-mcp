@@ -51,6 +51,7 @@ A curated list of MCP (Model Context Protocol) servers for healthcare, medical, 
 | [AgentCare MCP](https://github.com/Kartha-AI/agentcare-mcp) | FHIR EMR for Cerner and Epic | Free | ![GitHub stars](https://img.shields.io/github/stars/Kartha-AI/agentcare-mcp?style=flat) |
 | [Health Record MCP](https://github.com/jmandel/health-record-mcp) | EHR clinical data via MCP | Free | ![GitHub stars](https://img.shields.io/github/stars/jmandel/health-record-mcp?style=flat) |
 | [Eka MCP](https://github.com/eka-care/eka_mcp_server) | Indian healthcare: 500K+ drugs, 180+ protocols | Free | ![GitHub stars](https://img.shields.io/github/stars/eka-care/eka_mcp_server?style=flat) |
+| [Magent](https://magentlab.com/docs/mcp) | 844 clinical tools for AI agents: 842 cited clinical calculators + ICD-10-CM, RxNorm, and LOINC code lookup (hosted MCP & x402). Not a medical device. Not a diagnosis or dosing recommendation. | $0.005/call (x402 USDC on Base) | — |
 
 ---
 
