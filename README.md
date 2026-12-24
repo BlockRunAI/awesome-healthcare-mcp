@@ -85,6 +85,7 @@ A curated list of MCP (Model Context Protocol) servers for healthcare, medical, 
 | Name | Description | Pricing | Stars | Contributor |
 |------|-------------|---------|-------|-------------|
 | [ChatSpatial](https://github.com/cafferychen777/ChatSpatial) | Spatial transcriptomics analysis | Free | ![stars](https://img.shields.io/github/stars/cafferychen777/ChatSpatial?style=flat) | *[@cafferychen777](https://github.com/cafferychen777)* |
+| [martllm](https://github.com/AL-Global-Org/martllm) | Media APIs for ads: image, video, music, speech | Freemium | ![stars](https://img.shields.io/github/stars/AL-Global-Org/martllm?style=flat) | *[@al-global-tech](https://github.com/al-global-tech)* |
 | [onekgpd-mcp](https://github.com/de-grave/onekgpd-mcp) | 1000 Genomes Project dataset | Free | ![stars](https://img.shields.io/github/stars/de-grave/onekgpd-mcp?style=flat) | *[@de-grave](https://github.com/de-grave)* |
 
 ---
