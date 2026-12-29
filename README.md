@@ -41,6 +41,7 @@ A curated list of MCP (Model Context Protocol) servers for healthcare, medical, 
 | [PopHIVE MCP](https://github.com/Cicatriiz/pophive-mcp-server) | Yale PopHIVE real-time health data | Free | ![GitHub stars](https://img.shields.io/github/stars/Cicatriiz/pophive-mcp-server?style=flat) |
 | [Medical MCP](https://github.com/JamesANZ/medical-mcp) | FDA, WHO, PubMed, Google Scholar, RxNorm | Free | ![GitHub stars](https://img.shields.io/github/stars/JamesANZ/medical-mcp?style=flat) |
 | [NCBI MCP](https://github.com/vitorpavinato/ncbi-mcp-server) | NCBI databases, 35M+ PubMed articles | Free | ![GitHub stars](https://img.shields.io/github/stars/vitorpavinato/ncbi-mcp-server?style=flat) |
+| [DocketGrade MCP](https://github.com/docketgrade/docketgrade-mcp-plugin) | US FDA Warning Letters, 21 CFR, CDMO dba/fka aliases, and NIH PMC human clinical trial 2D outcomes & COI for supplements, foods, and cosmetics | Freemium | ![GitHub stars](https://img.shields.io/github/stars/docketgrade/docketgrade-mcp-plugin?style=flat) |
 
 ---
 
